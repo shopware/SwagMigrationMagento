@@ -125,7 +125,7 @@ abstract class MagentoConverter extends Converter
                 $value = 'option_' . $value;
             }
             if (isset($attribute['frontend_input']) && $attribute['frontend_input'] === 'multiselect') {
-                $explodedValue = \explode(',', $value);
+                $explodedValue = \explode(',', (string) $value);
 
                 $options = [];
                 foreach ($explodedValue as $currentOption) {

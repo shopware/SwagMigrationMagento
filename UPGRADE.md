@@ -1,3 +1,7 @@
+# 15.0.0
+
+- [BREAKING] Raised required `swag/migration-assistant` version from `~19.0` to `~20.0`.
+
 # 14.0.0
 
 - [BREAKING] Raised required `swag/migration-assistant` version from `~18.0` to `~19.0`.
