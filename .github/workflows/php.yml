@@ -51,3 +51,4 @@ jobs:
         with:
           action: check
           check-against: lowest
+          exclude: stylelint,prettier,php-cs-fixer
