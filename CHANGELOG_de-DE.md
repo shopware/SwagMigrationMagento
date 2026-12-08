@@ -1,3 +1,8 @@
+# 20.0.0
+
+- Kompatibilität mit Migration Assistant Version 20.
+- Mindestanforderung des Migration Assistant auf ~20.0 erhöht.
+
 # 14.0.0
 
 - Kompatibilität mit Migration Assistant Version 19.
